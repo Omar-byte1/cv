@@ -1,0 +1,151 @@
+.header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 34px;
+  letter-spacing: -0.01em;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.sections {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 16px;
+}
+
+.block {
+  padding: 18px;
+}
+
+.blockTitle {
+  margin: 0;
+  font-family: var(--font-title);
+  letter-spacing: 0.01em;
+  font-size: 18px;
+}
+
+.muted {
+  margin: 8px 0 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.bars {
+  display: grid;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.barRow {
+  display: grid;
+  grid-template-columns: 140px 1fr 42px;
+  gap: 12px;
+  align-items: center;
+}
+
+.skillName {
+  font-weight: 750;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 13px;
+  letter-spacing: 0.01em;
+}
+
+.track {
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(0, 212, 255, 0.95), rgba(124, 58, 237, 0.9));
+  box-shadow: 0 0 22px rgba(0, 212, 255, 0.16);
+}
+
+.pct {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.68);
+  text-align: right;
+}
+
+.pillGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.pill {
+  appearance: none;
+  font: inherit;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.pill:hover {
+  transform: translateY(-1px);
+  border-color: rgba(0, 212, 255, 0.22);
+  box-shadow: 0 0 0 1px rgba(0, 212, 255, 0.10), 0 16px 45px rgba(0, 0, 0, 0.42);
+}
+
+.pillIcon {
+  width: 16px;
+  height: 16px;
+  color: rgba(0, 212, 255, 0.82);
+}
+
+.methodRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.methodLeft {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.methodIcon {
+  width: 18px;
+  height: 18px;
+  color: rgba(245, 158, 11, 0.9);
+  filter: drop-shadow(0 0 14px rgba(245, 158, 11, 0.18));
+}
+
+@media (max-width: 1100px) {
+  .sections {
+    grid-template-columns: 1fr;
+  }
+
+  .barRow {
+    grid-template-columns: 120px 1fr 42px;
+  }
+}
+
